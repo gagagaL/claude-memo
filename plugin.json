@@ -1,0 +1,13 @@
+{
+  "name": "memo",
+  "version": "1.0.0",
+  "description": "技術書メモ管理プラグイン - 技術書の学習内容をマークダウンファイルに構造的に記録",
+  "author": "kf",
+  "commands": [
+    {
+      "name": "memo",
+      "description": "技術書メモの作成・追記",
+      "file": ".claude/commands/memo.md"
+    }
+  ]
+}
